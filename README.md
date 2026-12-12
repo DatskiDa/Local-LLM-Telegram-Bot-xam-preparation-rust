@@ -5,7 +5,7 @@
 [![Rust](https://img.shields.io/badge/Rust-2021-orange?logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![SQLite](https://img.shields.io/badge/SQLite-bundled-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 
-Порт на Rust форка [@DatskiDa](https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation) (оригинальный проект — [@nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation)). Полностью совместим с базой вопросов `questions.json` и базой прогресса `progress.sqlite3` из Python-версии.
+Порт на Rust форка [@DatskiDa](https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation) (оригинальный проект — [@nogcoJlHyx](https://github.com/nogcoJlHyx/Local-LLM-Telegram-Bot-xam-preparation)). Полностью совместим с базой вопросов `questions.json` и базой прогресса `progress.sqlite3` из Python-версии.
 
 ## Как проходит тренировка
 
@@ -21,7 +21,7 @@
 Понадобятся [Rust](https://rustup.rs/), установленный [Ollama](https://ollama.com/) и токен Telegram-бота от [@BotFather](https://t.me/BotFather).
 
 ```powershell
-git clone https://github.com/DatskiDa/Local-LLM-Telegram-Bot-xam-preparation-rust.git
+git clone https://github.com/Little-hackathons/Local-LLM-Telegram-Bot-xam-preparation-rust.git
 cd Local-LLM-Telegram-Bot-xam-preparation-rust
 Copy-Item .env.example .env
 ```
